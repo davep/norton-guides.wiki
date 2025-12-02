@@ -9,7 +9,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Title                                    | Name           | Licence | Status |
 |------------------------------------------|----------------|---------|--------|
 | Accounting For Clipper                   | Afc.ng         | ARR     |        |
-| AdLib and Sound Blaster reference guide. | SBGUIDE.NG     | ARR     |        |
+| AdLib and Sound Blaster reference guide. | SBGUIDE.NG     | Unclear | Seems to be made for BBS distribution so [published](https://norton-guides.davep.dev/sbguide/index.html) |
 | Advantage Xbase Server v3.51             | AXS.NG         | ARR     |        |
 | Area Codes                               | AREACODE.NG    | ARR     |        |
 | Assembly Language                        | ASM.NG         | ARR     |        |
