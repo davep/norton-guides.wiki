@@ -1,0 +1,116 @@
+Below is a table of all the Norton Guide files I have and which I could possible publish (there are some I also have for testing that are from people's personal or internal projects, which I've removed from this list). The table will be updated if/when I am able to publish a guide to [the main site](https://norton-guides.davep.dev).
+
+To start with, all guides are marked as having a licence which is All Rights Reserved (ARR). I'm going to go through the list and update the licence with actual details, and will update the `Status` column with the can/is-published status of the guide.
+
+If you have more guides you'd like to send me, please do. If it is a guide that I'm permitted to publish I'll add it to the repository.
+
+Also, if you have access to the copyright holder of any of these guides and if you can get a licence/release from them that allows for publishing, I'd love to hear from you!
+
+| Title                                    | Name           | Licence | Status |
+|------------------------------------------|----------------|---------|--------|
+| Accounting For Clipper                   | Afc.ng         | ARR     |        |
+| AdLib and Sound Blaster reference guide. | SBGUIDE.NG     | ARR     |        |
+| Advantage Xbase Server v3.51             | AXS.NG         | ARR     |        |
+| Area Codes                               | AREACODE.NG    | ARR     |        |
+| Assembly Language                        | ASM.NG         | ARR     |        |
+| BandIT Reporter Version 2.0 (beta 1)     | BANDIT.NG      | ARR     |        |
+| BandIT Reporter Version 2.0 (beta 1)     | bandit2.ng     | ARR     |        |
+| BIOS ref.                                | BIOS.NG        | ARR     |        |
+| Blinker 3.2 Online Reference             | BLINKER.NG     | ARR     |        |
+| Btrieve User's Guide                     | BT.NG          | ARR     |        |
+| CA-Clipper 5.2 Internal Errors           | IERROR.NG      | ARR     |        |
+| CA-Clipper 5.2 » Drivers Guide           | C52G07B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Error Messages          | C52G02B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Guide To CA-Clipper     | C52G01B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Release Notes           | C52G05B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Sample Reference        | C52G06B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Technical Reference     | C52G03B.NG     | ARR     |        |
+| CA-Clipper 5.2 » Utilities               | C52G04B.NG     | ARR     |        |
+| CA-Clipper 5.3 » Error Messages          | C53G02C.NG     | ARR     |        |
+| CA-Clipper 5.3 » Guide To CA-Clipper     | C53G01C.NG     | ARR     |        |
+| CA-Clipper 5.3 » Technical Reference     | C53G03C.NG     | ARR     |        |
+| CA-Clipper 5.3 » Utilities               | C53G04C.NG     | ARR     |        |
+| CA-Clipper Tools » Book 4-Appendices     | TOOLS4-A.NG    | ARR     |        |
+| CA-Clipper Tools » Books 1-3             | TOOLS1-3.NG    | ARR     |        |
+| CA-Clipper User Group Directory          | CLIPUG.NG      | ARR     |        |
+| Click! 2.00 Source Code Reformatter      | CLICK.NG       | ARR     |        |
+| ClipMore 3.0 Reference Manual            | CM.NG          | ARR     |        |
+| ClipMore Manual                          | CLIPMORE.NG    | ARR     |        |
+| Clipper 5.00a » Internal Errors  V1.01   | cl5ie101.ng    | ARR     |        |
+| Clipper 5.00a » Internal Errors  V1.04   | cl5ie4.ng      | ARR     |        |
+| Clipper 5.01 vs 1.29 Anomalies (#04)     | cl5104.ng      | ARR     |        |
+| Clipper 5.01a » Release Notes            | c501a.ng       | ARR     |        |
+| Clipper 5.2c » Anomalies & IE's v0.99    | cl52an00.ng    | ARR     |        |
+| Comix 3.0 Reference Manual               | CMX.NG         | ARR     |        |
+| Creating Your Own Database               | CREATING.NG    | ARR     |        |
+| db_VISTA III                             | VISTA.NG       | ARR     |        |
+| dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     |        |
+| DD Manager                               | dd.ng          | ARR     |        |
+| DEBUG                                    | debug.ng       | ARR     |        |
+| DOS 5.0 Ref.                             | DOS5.NG        | ARR     |        |
+| DOS kommando database.                   | DOS-DK.NG      | ARR     |        |
+| Dos Protected Mode Interface             | DPMI.NG        | ARR     |        |
+| DPMI v1 Norton Guide                     | dpmiv1.ng      | ARR     |        |
+| EDLIN                                    | edlin.ng       | ARR     |        |
+| Expert Guide                             | eg.ng          | ARR     |        |
+| Expert Help Manual (v1.09 DK1)           | EHD1.NG        | ARR     |        |
+| Expert Help On-Line Manual v1.09         | EH.NG          | ARR     |        |
+| Ferns' Graphics Library V 1.5            | fgl_v15.ng     | ARR     |        |
+| FlexFile Reference Guide                 | FLEXFILE.NG    | ARR     |        |
+| Fortress Client Reference 1.0 [Clipper]  | FTCLIENT.NG    | ARR     |        |
+| Fortress Optimizer 1.0 [Clipper]         | FTOPT.NG       | ARR     |        |
+| Fortress Server Reference 1.0            | FTSERVER.NG    | ARR     |        |
+| FUNCky                                   | FUNCKY.NG      | ARR     |        |
+| FUNCky II Clipper Surface Guides         | FUNCKYCL.NG    | ARR     |        |
+| Grumpfish Library                        | GRUMP.NG       | ARR     |        |
+| GrumpFish Speller Version 1.0            | spell.ng       | ARR     |        |
+| GT_LIB v1.0 Reference Guide Release 2.0  | GT_LIBNG.NG    | ARR     |        |
+| iAPx86                                   | X86.NG         | ARR     |        |
+| Internal Guide for Clipper 5.X   » Guide | internal.ng    | ARR     |        |
+| Interrupts & Ports                       | INT.NG         | ARR     |        |
+| Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG    | ARR     |        |
+| Mach SIx v2.0 - Reference Guide          | m62.ng         | ARR     |        |
+| Microsoft C                              | MSC.NG         | ARR     |        |
+| MOD File Format                          | MODFORM.NG     | ARR     |        |
+| More Clipper Part One                    | clipncpp.ng    | ARR     |        |
+| MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     |        |
+| Nanforum Toolkit v3.05 Reference Guide   | NANFOR.NG      | ARR     |        |
+| NANTUCKET TOOLS II for Clipper 5.01      | NT2501US.NG    | ARR     |        |
+| NEC P6 Steuerzeichen                     | nec_p6.ng      | ARR     |        |
+| NetLib, Version 6.5                      | Nlc65.ng       | ARR     |        |
+| NOVLIB 2.1 » Library of Novell functions | NOVLIB.NG      | ARR     |        |
+| OSLIB v1.06                              | OSLIB.NG       | ARR     |        |
+| Paradox Engine 2.0 for C                 | PXENG.NG       | ARR     |        |
+| PBMake 2.15 for Clipper, Xbase++, C and  | Pbmake.ng      | ARR     |        |
+| PERL 4.0 Reference Guide                 | PERL.NG        | ARR     |        |
+| PKZIP 2.0 Reference Guide                | PKZIP2.NG      | ARR     |        |
+| Programmers Reference 0.02b              | PROGREF.NG     | ARR     |        |
+| QuickBASIC 3.0                           | QBASIC.NG      | ARR     |        |
+| R&R Tips & Techniques                    | RR-TIPS.NG     | ARR     |        |
+| Ralf Brown                               | RBINT.NG       | ARR     |        |
+| Rescue5 v1.0 CA-Clipper 5 decompiler  ►  | RESCUE.NG      | ARR     |        |
+| SIx Driver RDD - Reference Guide (1.0)   | DBFSIX.NG      | ARR     |        |
+| SIx Driver RDD v3.00 - Reference Guide   | SIX3.NG        | ARR     |        |
+| SOS Help! v2.03 for CA-Clipper           | SOS4CLIP.NG    | ARR     |        |
+| sxApi Library Online Reference           | SIX.NG         | ARR     |        |
+| Syntaxes PostScript                      | postscri.ng    | ARR     |        |
+| TASM v4.0                                | TASM4.NG       | ARR     |        |
+| Tasq Common files                        | TASQ_COM.NG    | ARR     |        |
+| Telepathy Communications Library         | TELEPATH.NG    | ARR     |        |
+| TexAS Laser Printer Library              | TEXLASER.NG    | ARR     |        |
+| The Beatles                              | BEATLES.NG     | ARR     |        |
+| The Expert Help Hypertext System         | EH-INFO.NG     | ARR     |        |
+| The Guide to Class(y) v2.0a              | CLASS(Y).NG    | ARR     |        |
+| The Guide to Clip-4-Win version 3.0      | CLIP4WIN.NG    | ARR     |        |
+| The Guide To Clipper                     | CLGUIDE.NG     | ARR     |        |
+| The Library for Clipper                  | LIBGUIDE.NG    | ARR     |        |
+| The Light Bulb Norton Guide              | bulbs.ng       | ARR     |        |
+| The OverLay() Library for Clipper        | OVERCL.NG      | ARR     |        |
+| Tom Rettigs Library                      | TR.NG          | ARR     |        |
+| Trident SVGA Database.                   | trident.ng     | ARR     |        |
+| Turbo Basic                              | TBASIC.NG      | ARR     |        |
+| Turbo C                                  | TCC.NG         | ARR     |        |
+| UI-2 Beta 2                              | UI2.NG         | ARR     |        |
+| VGA registers                            | VGAREGS.NG     | ARR     |        |
+| Warplink version 2.6                     | {WARP}.NG      | ARR     |        |
+| XMS Specification  (version 3.0)         | XMS30.NG       | ARR     |        |
