@@ -13,8 +13,8 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Advantage Xbase Server v3.51             | AXS.NG         | ARR     | Copyright 1995 Extended Systems Incorporated |
 | Area Codes                               | AREACODE.NG    | Unclear | No copyright message, long passed around BBS systems in various non-NG forms, contains information that was otherwise in the public domain; so [published](https://norton-guides.davep.dev/areacode/index.html) |
 | Assembly Language                        | ASM.NG         | ARR     | Copyright (C) 1987 by Peter Norton Computing, Inc., was written by Craig Stinson, Brad Kingsbury, Kevin Goldstein, John Socha, and Peter Norton |
-| BandIT Reporter Version 2.0 (beta 1)     | BANDIT.NG      | ARR     |        |
-| BandIT Reporter Version 2.0 (beta 1)     | bandit2.ng     | ARR     |        |
+| BandIT Reporter Version 2.0 (beta 1)     | BANDIT.NG      | ARR     | Copyright 1992-1994 The Fieldston Consulting Group, Inc |
+| BandIT Reporter Version 2.0 (beta 1)     | bandit2.ng     | ARR     | Copyright 1992-1994 The Fieldston Consulting Group, Inc |
 | BIOS ref.                                | BIOS.NG        | ARR     |        |
 | Blinker 3.2 Online Reference             | BLINKER.NG     | ARR     |        |
 | Btrieve User's Guide                     | BT.NG          | ARR     |        |
