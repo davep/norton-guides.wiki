@@ -11,7 +11,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Accounting For Clipper                   | Afc.ng         | ARR     |        |
 | AdLib and Sound Blaster reference guide. | SBGUIDE.NG     | Unclear | Seems to be made for BBS distribution so [published](https://norton-guides.davep.dev/sbguide/index.html) |
 | Advantage Xbase Server v3.51             | AXS.NG         | ARR     |        |
-| Area Codes                               | AREACODE.NG    | ARR     |        |
+| Area Codes                               | AREACODE.NG    | Unclear | No copyright message, long passed around BBS systems in various non-NG forms, contains information that was otherwise in the public domain; so [published](https://norton-guides.davep.dev/areacode/index.html) |
 | Assembly Language                        | ASM.NG         | ARR     |        |
 | BandIT Reporter Version 2.0 (beta 1)     | BANDIT.NG      | ARR     |        |
 | BandIT Reporter Version 2.0 (beta 1)     | bandit2.ng     | ARR     |        |
