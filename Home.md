@@ -32,7 +32,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | CA-Clipper 5.3 » Utilities               | C53G04C.NG     | ARR     | Copyright Computer Associates International |
 | CA-Clipper Tools » Book 4-Appendices     | TOOLS4-A.NG    | ARR     | Copyright Computer Associates International |
 | CA-Clipper Tools » Books 1-3             | TOOLS1-3.NG    | ARR     | Copyright Computer Associates International |
-| CA-Clipper User Group Directory          | CLIPUG.NG      | ARR     |        |
+| CA-Clipper User Group Directory          | CLIPUG.NG      | ARR     | Copyright Computer Associates International, but distribution is encouraged; so [published](https://norton-guides.davep.dev/clipug/index.html) |
 | Click! 2.00 Source Code Reformatter      | CLICK.NG       | ARR     |        |
 | ClipMore 3.0 Reference Manual            | CM.NG          | ARR     |        |
 | ClipMore Manual                          | CLIPMORE.NG    | ARR     |        |
