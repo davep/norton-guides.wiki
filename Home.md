@@ -18,18 +18,18 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | BIOS ref.                                | BIOS.NG        | Unclear | No copyright, no author, was common on BBS systems; contains information otherwise in the public domain; so [published](https://norton-guides.davep.dev/bios/index.html) |
 | Blinker 3.2 Online Reference             | BLINKER.NG     | ARR     | (C) 1990-95 Assembler Software Manufacturers Inc. |
 | Btrieve User's Guide                     | BT.NG          | ARR     | No licence or copyright information in the guide; status unknown |
-| CA-Clipper 5.2 Internal Errors           | IERROR.NG      | ARR     |        |
-| CA-Clipper 5.2 » Drivers Guide           | C52G07B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Error Messages          | C52G02B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Guide To CA-Clipper     | C52G01B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Release Notes           | C52G05B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Sample Reference        | C52G06B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Technical Reference     | C52G03B.NG     | ARR     |        |
-| CA-Clipper 5.2 » Utilities               | C52G04B.NG     | ARR     |        |
-| CA-Clipper 5.3 » Error Messages          | C53G02C.NG     | ARR     |        |
-| CA-Clipper 5.3 » Guide To CA-Clipper     | C53G01C.NG     | ARR     |        |
-| CA-Clipper 5.3 » Technical Reference     | C53G03C.NG     | ARR     |        |
-| CA-Clipper 5.3 » Utilities               | C53G04C.NG     | ARR     |        |
+| CA-Clipper 5.2 Internal Errors           | IERROR.NG      | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Drivers Guide           | C52G07B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Error Messages          | C52G02B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Guide To CA-Clipper     | C52G01B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Release Notes           | C52G05B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Sample Reference        | C52G06B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Technical Reference     | C52G03B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.2 » Utilities               | C52G04B.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.3 » Error Messages          | C53G02C.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.3 » Guide To CA-Clipper     | C53G01C.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.3 » Technical Reference     | C53G03C.NG     | ARR     | Copyright Computer Associates International |
+| CA-Clipper 5.3 » Utilities               | C53G04C.NG     | ARR     | Copyright Computer Associates International |
 | CA-Clipper Tools » Book 4-Appendices     | TOOLS4-A.NG    | ARR     |        |
 | CA-Clipper Tools » Books 1-3             | TOOLS1-3.NG    | ARR     |        |
 | CA-Clipper User Group Directory          | CLIPUG.NG      | ARR     |        |
