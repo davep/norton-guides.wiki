@@ -45,7 +45,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Creating Your Own Database               | CREATING.NG    | Unclear | No copyright statement or licence included. I believe this came with the original Norton Guide tools; assuming ARR |
 | db_VISTA III                             | VISTA.NG       | Public Domain | Explicit right to distribute given in the guide |
 | dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     | Copyright (c) 1993 Raymond J. Kuyvenhoven |
-| DD Manager                               | dd.ng          | ARR     |        |
+| DD Manager                               | dd.ng          | Unclear | No copyright statement or licence included |
 | DEBUG                                    | debug.ng       | ARR     |        |
 | DOS 5.0 Ref.                             | DOS5.NG        | ARR     |        |
 | DOS kommando database.                   | DOS-DK.NG      | ARR     |        |
