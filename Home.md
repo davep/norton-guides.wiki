@@ -39,7 +39,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Clipper 5.00a » Internal Errors  V1.01   | cl5ie101.ng    | Unclear | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie101/index.html) |
 | Clipper 5.00a » Internal Errors  V1.04   | cl5ie4.ng      | Unclear | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie4/index.html) |
 | Clipper 5.01 vs 1.29 Anomalies (#04)     | cl5104.ng      | Unclear | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5104/index.html) |
-| Clipper 5.01a » Release Notes            | c501a.ng       | ARR     |        |
+| Clipper 5.01a » Release Notes            | c501a.ng       | ARR     | Copyright Computer Associates 1992 |
 | Clipper 5.2c » Anomalies & IE's v0.99    | cl52an00.ng    | ARR     |        |
 | Comix 3.0 Reference Manual               | CMX.NG         | ARR     |        |
 | Creating Your Own Database               | CREATING.NG    | ARR     |        |
