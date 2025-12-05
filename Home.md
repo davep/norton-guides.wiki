@@ -44,7 +44,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Comix 3.0 Reference Manual               | CMX.NG         | ARR     | Copyright LodeStone Consortium 1994. All rights reserved |
 | Creating Your Own Database               | CREATING.NG    | Unclear | No copyright statement or licence included. I believe this came with the original Norton Guide tools; assuming ARR |
 | db_VISTA III                             | VISTA.NG       | Public Domain | Explicit right to distribute given in the guide |
-| dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     |        |
+| dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     | Copyright (c) 1993 Raymond J. Kuyvenhoven |
 | DD Manager                               | dd.ng          | ARR     |        |
 | DEBUG                                    | debug.ng       | ARR     |        |
 | DOS 5.0 Ref.                             | DOS5.NG        | ARR     |        |
