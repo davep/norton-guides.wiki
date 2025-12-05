@@ -42,7 +42,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Clipper 5.01a » Release Notes            | c501a.ng       | ARR     | Copyright Computer Associates 1992 |
 | Clipper 5.2c » Anomalies & IE's v0.99    | cl52an00.ng    | Free to publish | (C) Copyright 1993 Robert Hercz and says free to publish; so [published](https://norton-guides.davep.dev/cl52an00/index.html) |
 | Comix 3.0 Reference Manual               | CMX.NG         | ARR     | Copyright LodeStone Consortium 1994. All rights reserved |
-| Creating Your Own Database               | CREATING.NG    | ARR     |        |
+| Creating Your Own Database               | CREATING.NG    | Unclear | No copyright statement or licence included. I believe this came with the original Norton Guide tools; assuming ARR |
 | db_VISTA III                             | VISTA.NG       | ARR     |        |
 | dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     |        |
 | DD Manager                               | dd.ng          | ARR     |        |
