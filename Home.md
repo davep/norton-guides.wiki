@@ -46,7 +46,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | db_VISTA III                             | VISTA.NG       | Public Domain | Explicit right to distribute given in the guide |
 | dbReport 1.1 » Report Engine             | DBREPORT.NG    | ARR     | Copyright (c) 1993 Raymond J. Kuyvenhoven |
 | DD Manager                               | dd.ng          | Unclear | No copyright statement or licence included |
-| DEBUG                                    | debug.ng       | ARR     |        |
+| DEBUG                                    | debug.ng       | Unclear | No copyright statement or licence included; marked as created by Herning BaadeVærft in April 1993; I have a memory that it was commonly distributed on BBS systems; so [published](https://norton-guides.davep.dev/debug/index.html) |
 | DOS 5.0 Ref.                             | DOS5.NG        | ARR     |        |
 | DOS kommando database.                   | DOS-DK.NG      | ARR     |        |
 | Dos Protected Mode Interface             | DPMI.NG        | ARR     |        |
