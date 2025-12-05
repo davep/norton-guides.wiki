@@ -49,7 +49,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | DEBUG                                    | debug.ng       | Unclear | No copyright statement or licence included; marked as created by Herning BaadeVærft in April 1993; I have a memory that it was commonly distributed on BBS systems; so [published](https://norton-guides.davep.dev/debug/index.html) |
 | DOS 5.0 Ref.                             | DOS5.NG        | Unclear | No copyright or licence information included; but was common on many BBS systems and seems to be based on public domain information that was otherwise available; so [published](https://norton-guides.davep.dev/dos5/index.html) |
 | DOS kommando database.                   | DOS-DK.NG      | ARR     | (C)opyright 1990 by L. Thomsen. d. 1-7-90.; but also permits making available; so [published](https://norton-guides.davep.dev/dos-dk/index.html) |
-| Dos Protected Mode Interface             | DPMI.NG        | ARR     |        |
+| Dos Protected Mode Interface             | DPMI.NG        | Unclear | No copyright or licence information included; but was common on many BBS systems and seems to be based on public domain information that was otherwise available; so [published](https://norton-guides.davep.dev/dpmi/index.html) |
 | DPMI v1 Norton Guide                     | dpmiv1.ng      | ARR     |        |
 | EDLIN                                    | edlin.ng       | ARR     |        |
 | Expert Guide                             | eg.ng          | ARR     |        |
