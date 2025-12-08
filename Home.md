@@ -53,8 +53,8 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | DPMI v1 Norton Guide                     | dpmiv1.ng      | Public Domain | Apparently I wrote this. I didn't remember writing this, but now I look at it it rings a very vague bell; so consider this public domain as the information within it was; so [published](https://norton-guides.davep.dev/dpmiv1/index.html) |
 | EDLIN                                    | edlin.ng       | Unclear | No copyright statement or licence included; marked as created by Herning BaadeVærft in April 1993; I have a memory that it was commonly distributed on BBS systems; so [published](https://norton-guides.davep.dev/edlin/index.html) |
 | Expert Guide                             | eg.ng          | GPL     | Copyright Dave Pearson; mine to [publish](https://norton-guides.davep.dev/eg/index.html) |
-| Expert Help Manual (v1.09 DK1)           | EHD1.NG        | ARR     |        |
-| Expert Help On-Line Manual v1.09         | EH.NG          | ARR     |        |
+| Expert Help Manual (v1.09 DK1)           | EHD1.NG        | ARR     | Copyright © 1990 - 1992 SofSolutions Co |
+| Expert Help On-Line Manual v1.09         | EH.NG          | ARR     | Copyright © 1990 - 1992 SofSolutions Co |
 | Ferns' Graphics Library V 1.5            | fgl_v15.ng     | ARR     |        |
 | FlexFile Reference Guide                 | FLEXFILE.NG    | ARR     |        |
 | Fortress Client Reference 1.0 [Clipper]  | FTCLIENT.NG    | ARR     |        |
