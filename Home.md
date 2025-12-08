@@ -56,7 +56,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Expert Help Manual (v1.09 DK1)           | EHD1.NG        | ARR     | Copyright © 1990 - 1992 SofSolutions Co |
 | Expert Help On-Line Manual v1.09         | EH.NG          | ARR     | Copyright © 1990 - 1992 SofSolutions Co |
 | Ferns' Graphics Library V 1.5            | fgl_v15.ng     | ARR     | This software is copyright (C) 1993, 1994, 1995, Ferns Paanakker; but this is the shareware demo version which encouraged distribution; so [published](https://norton-guides.davep.dev/fgl_v15/index.html) |
-| FlexFile Reference Guide                 | FLEXFILE.NG    | ARR     |        |
+| FlexFile Reference Guide                 | FLEXFILE.NG    | ARR     | Copyright © 1990, 1991 Ganahl Software, Inc |
 | Fortress Client Reference 1.0 [Clipper]  | FTCLIENT.NG    | ARR     |        |
 | Fortress Optimizer 1.0 [Clipper]         | FTOPT.NG       | ARR     |        |
 | Fortress Server Reference 1.0            | FTSERVER.NG    | ARR     |        |
