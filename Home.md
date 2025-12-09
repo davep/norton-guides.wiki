@@ -65,7 +65,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Grumpfish Library                        | GRUMP.NG       | ARR     | Copyright 1988-89 Greg Lief |
 | GrumpFish Speller Version 1.0            | spell.ng       | ARR     | Copyright 1993 Joseph D. Booth |
 | GT_LIB v1.0 Reference Guide Release 2.0  | GT_LIBNG.NG    | Public Domain | Public Domain library; so [published](https://norton-guides.davep.dev/gt_libng/index.html) |
-| iAPx86                                   | X86.NG         | ARR     |        |
+| iAPx86                                   | X86.NG         | Unclear | No copyright notice, no author given; but I seem to remember it and other forms of it doing the rounds on BBS systems; so [published](https://norton-guides.davep.dev/x86/index.html) |
 | Internal Guide for Clipper 5.X   » Guide | internal.ng    | ARR     |        |
 | Interrupts & Ports                       | INT.NG         | ARR     |        |
 | Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG    | ARR     |        |
