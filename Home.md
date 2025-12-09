@@ -63,7 +63,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | FUNCky                                   | FUNCKY.NG      | ARR     | Copyright (C) 1989 dLESKO ASSOCIATES |
 | FUNCky II Clipper Surface Guides         | FUNCKYCL.NG    | Unclear | No copyright notice or licence in the guide; assuming copyright dLESKO ASSOCIATES |
 | Grumpfish Library                        | GRUMP.NG       | ARR     | Copyright 1988-89 Greg Lief |
-| GrumpFish Speller Version 1.0            | spell.ng       | ARR     |        |
+| GrumpFish Speller Version 1.0            | spell.ng       | ARR     | Copyright 1993 Joseph D. Booth |
 | GT_LIB v1.0 Reference Guide Release 2.0  | GT_LIBNG.NG    | ARR     |        |
 | iAPx86                                   | X86.NG         | ARR     |        |
 | Internal Guide for Clipper 5.X   » Guide | internal.ng    | ARR     |        |
