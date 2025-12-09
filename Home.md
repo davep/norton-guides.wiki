@@ -68,7 +68,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | iAPx86                                   | X86.NG         | Unclear | No copyright notice, no author given; but I seem to remember it and other forms of it doing the rounds on BBS systems; so [published](https://norton-guides.davep.dev/x86/index.html) |
 | Internal Guide for Clipper 5.X   » Guide | internal.ng    | ARR     | Copyright © Tom Groeger 1995; documentation expressly forbids transformation and publishing; email [sent to Tom](https://www.tomsoft.de/kontakt) to request permission |
 | Interrupts & Ports                       | INT.NG         | Public Domain | Guide states it is in the public domain; so [published](https://norton-guides.davep.dev/int/index.html) |
-| Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG    | ARR     |        |
+| Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG    | ARR     | Copyright 1991 Lamaura Development Limited |
 | Mach SIx v2.0 - Reference Guide          | m62.ng         | ARR     |        |
 | Microsoft C                              | MSC.NG         | ARR     |        |
 | MOD File Format                          | MODFORM.NG     | ARR     |        |
