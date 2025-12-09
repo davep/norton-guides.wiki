@@ -73,7 +73,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Microsoft C                              | MSC.NG         | ARR     |        |
 | MOD File Format                          | MODFORM.NG     | ARR     |        |
 | More Clipper Part One                    | clipncpp.ng    | ARR     |        |
-| MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     |        |
+| MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     | Copyright Dark Black Software Ltd, 1993-95. Permission to publish given by Darren Lancaster; so [published](https://norton-guides.davep.dev/mrdebug/index.html) |
 | Nanforum Toolkit v3.05 Reference Guide   | NANFOR.NG      | ARR     |        |
 | NANTUCKET TOOLS II for Clipper 5.01      | NT2501US.NG    | ARR     |        |
 | NEC P6 Steuerzeichen                     | nec_p6.ng      | ARR     |        |
