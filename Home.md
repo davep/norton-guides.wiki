@@ -62,7 +62,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Fortress Server Reference 1.0            | FTSERVER.NG    | ARR     | Copyright LodeStone Consortium 1995 |
 | FUNCky                                   | FUNCKY.NG      | ARR     | Copyright (C) 1989 dLESKO ASSOCIATES |
 | FUNCky II Clipper Surface Guides         | FUNCKYCL.NG    | Unclear | No copyright notice or licence in the guide; assuming copyright dLESKO ASSOCIATES |
-| Grumpfish Library                        | GRUMP.NG       | ARR     |        |
+| Grumpfish Library                        | GRUMP.NG       | ARR     | Copyright 1988-89 Greg Lief |
 | GrumpFish Speller Version 1.0            | spell.ng       | ARR     |        |
 | GT_LIB v1.0 Reference Guide Release 2.0  | GT_LIBNG.NG    | ARR     |        |
 | iAPx86                                   | X86.NG         | ARR     |        |
