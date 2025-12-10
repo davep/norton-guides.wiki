@@ -70,7 +70,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Interrupts & Ports                       | INT.NG         | Public Domain | Guide states it is in the public domain; so [published](https://norton-guides.davep.dev/int/index.html) |
 | Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG    | ARR     | Copyright 1991 Lamaura Development Limited |
 | Mach SIx v2.0 - Reference Guide          | m62.ng         | ARR     | Copyright © 1992-1994 SuccessWare 90, Inc |
-| Microsoft C                              | MSC.NG         | ARR     |        |
+| Microsoft C                              | MSC.NG         | ARR     | Copyright (C) 1987, by Peter Norton Computing, Inc., was written by Deirdre Poeltler, Kevin Goldstein, Bruce F. Webster, John Socha, and Peter Norton. |
 | MOD File Format                          | MODFORM.NG     | ARR     |        |
 | More Clipper Part One                    | clipncpp.ng    | ARR     |        |
 | MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     | Copyright Dark Black Software Ltd, 1993-95. Permission to publish given by Darren Lancaster; so [published](https://norton-guides.davep.dev/mrdebug/index.html) |
