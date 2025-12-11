@@ -74,7 +74,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | MOD File Format                          | MODFORM.NG     | Unclear | Compiled by Greg Mahlknecht, but appears to be intended for distribution (and I do see to remember it kicking about lots of BBS systems; so [published](https://norton-guides.davep.dev/modform/index.html) |
 | More Clipper Part One                    | clipncpp.ng    | Unclear | Copyright 1996 Andi Jahja; no explicit licence to publish, but I remember this doing the rounds on BBS download lists and ftp sites, as a Clipper FAQ of sorts; so [published](https://norton-guides.davep.dev/clipncpp/index.html) |
 | MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     | Copyright Dark Black Software Ltd, 1993-95. Permission to publish given by Darren Lancaster; so [published](https://norton-guides.davep.dev/mrdebug/index.html) |
-| Nanforum Toolkit v3.05 Reference Guide   | NANFOR.NG      | ARR     |        |
+| Nanforum Toolkit v3.05 Reference Guide   | NANFOR.NG      | Public Domain | Public domain library, so [published](https://norton-guides.davep.dev/nanfor/index.html) |
 | NANTUCKET TOOLS II for Clipper 5.01      | NT2501US.NG    | ARR     |        |
 | NEC P6 Steuerzeichen                     | nec_p6.ng      | ARR     |        |
 | NetLib, Version 6.5                      | Nlc65.ng       | ARR     |        |
