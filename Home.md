@@ -76,7 +76,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | MrDebug for CA-Clipper Ver 1.20.147ß     | MRDEBUG.NG     | ARR     | Copyright Dark Black Software Ltd, 1993-95. Permission to publish given by Darren Lancaster; so [published](https://norton-guides.davep.dev/mrdebug/index.html) |
 | Nanforum Toolkit v3.05 Reference Guide   | NANFOR.NG      | Public Domain | Public domain library, so [published](https://norton-guides.davep.dev/nanfor/index.html) |
 | NANTUCKET TOOLS II for Clipper 5.01      | NT2501US.NG    | ARR     | Copyright Nantucket Corp. 1991 |
-| NEC P6 Steuerzeichen                     | nec_p6.ng      | ARR     |        |
+| NEC P6 Steuerzeichen                     | nec_p6.ng      | Unclear | No copyright/licence included; author was Peter Prenting |
 | NetLib, Version 6.5                      | Nlc65.ng       | ARR     |        |
 | NOVLIB 2.1 » Library of Novell functions | NOVLIB.NG      | ARR     |        |
 | OSLIB v1.06                              | OSLIB.NG       | ARR     |        |
