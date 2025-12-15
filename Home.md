@@ -37,7 +37,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Class(y) | CLASS(Y).NG | f0176b8a82f810467f2796e662c30749 | ARR | Copyright © 1992-1994 Anton van Straaten |
 | Click! 2.00 Source Code Reformatter | CLICK.NG | 1842027ba418cbac12fd9591adc301a2 | ARR | Copyright (C) 1997 Phil Barnett, All Rights Reserved Worldwide; but Click was also published as "Freeware" and I remember Phil promoting distribution; so [published](https://norton-guides.davep.dev/click/index.html) |
 | ClipMore 3.0 Reference Manual | CM.NG | ef37e3e53cba813acdd4dd7e140097c7 | ARR | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
-| ClipMore 3.0 Reference Manual | CM.NG | f91dd1fe3dc1e5dad780b0fc3abd1d03 | ARR |  |
+| ClipMore 3.0 Reference Manual | CM.NG | f91dd1fe3dc1e5dad780b0fc3abd1d03 | ARR | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
 | ClipMore Manual | CLIPMORE.NG | a188e22055e5a0e2b32b6d0d52ea1f7b | ARR | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
 | Clipper 5.00a » Internal Errors  V1.01 | CL5IE101.NG | 3e3f3c3950457d5238d801179f57d7fa | ARR | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie101/index.html) |
 | Clipper 5.00a » Internal Errors  V1.04 | CL5IE4.NG | c8302ab016c5d8ddeac54abbc2a305cc | ARR | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie4/index.html) |
@@ -51,13 +51,13 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | dbReport 1.1 » Report Engine | DBREPORT.NG | 96cd35185d281b4789407497fd4d4e4c | ARR | Copyright (c) 1993 Raymond J. Kuyvenhoven |
 | DD Manager | DD.NG | 6dd9945d81144b9d473093339dae1edf | Unclear | No copyright statement or licence included |
 | DEBUG | DEBUG.NG | 46ccd601ff6bfb2d0ae126b9d5b1e99b | Unclear | No copyright statement or licence included; marked as created by Herning BaadeVærft in April 1993; I have a memory that it was commonly distributed on BBS systems; so [published](https://norton-guides.davep.dev/debug/index.html) |
-| dGE, Version 5.0 | DGE50.NG | 236193054205f36a32d1c77f8fd374e4 | ARR |  |
+| dGE, Version 5.0 | DGE50.NG | 236193054205f36a32d1c77f8fd374e4 | ARR | Copyright (C) 1993 Bits Per Second Ltd. and Pinnacle Publishing, Inc. |
 | DOS 5.0 Ref. | DOS5.NG | 3d2c4cb0830c3908ad2b8357b4ab258c | Unclear | No copyright or licence information included; but was common on many BBS systems and seems to be based on public domain information that was otherwise available; so [published](https://norton-guides.davep.dev/dos5/index.html) |
 | DOS kommando database. | DOS-DK.NG | a6260234d15e39c769c5aeff07034dae | ARR | (C)opyright 1990 by L. Thomsen. d. 1-7-90.; but also permits making available; so [published](https://norton-guides.davep.dev/dos-dk/index.html) |
 | Dos Protected Mode Interface | DPMI.NG | 9614a3a4ef0f1d9971c27de1559e8d68 | Unclear | No copyright or licence information included; but was common on many BBS systems and seems to be based on public domain information that was otherwise available; so [published](https://norton-guides.davep.dev/dpmi/index.html) |
 | DPMI v1 Norton Guide | DPMIV1.NG | 15150f68282b5bb02eeded4cf1c04573 | Public Domain | Apparently I wrote this. I didn't remember writing this, but now I look at it it rings a very vague bell; so consider this public domain as the information within it was; so [published](https://norton-guides.davep.dev/dpmiv1/index.html) |
 | EDLIN | EDLIN.NG | 0f83ab466c8c18cd725ddc60803097b6 | Unclear | No copyright statement or licence included; marked as created by Herning BaadeVærft in April 1993; I have a memory that it was commonly distributed on BBS systems; so [published](https://norton-guides.davep.dev/edlin/index.html) |
-| Escape! V3.0 | ESC.NG | da787ad3b62e3e1d7237210bb377058c | ARR |  |
+| Escape! V3.0 | ESC.NG | da787ad3b62e3e1d7237210bb377058c | ARR | Copyright (C) 1992 by Ogg Software and Pinnacle Publishing, Inc |
 | Expert Guide | EG.NG | bd747f41742f9eeb612cae4ce2d40c6c | GPL | Copyright Dave Pearson; mine to [publish](https://norton-guides.davep.dev/eg/index.html) |
 | Expert Help Manual (v1.09 DK1) | EHD1.NG | 1f9ab75932f1b7a46796021af88838ff | ARR | Copyright © 1990 - 1992 SofSolutions Co |
 | Expert Help On-Line Manual v1.09 | EH.NG | 960d278466a9757e7adaca1a685285a6 | ARR | Copyright © 1990 - 1992 SofSolutions Co |
@@ -68,7 +68,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Fortress Server Reference 1.0 | FTSERVER.NG | 1804477084319199305ca93cfe5d8cf1 | ARR | Copyright LodeStone Consortium 1995 |
 | FUNCky | FUNCKY.NG | e284c48ab637d412e056629e648abf17 | ARR | Copyright (C) 1989 dLESKO ASSOCIATES |
 | FUNCky II Clipper Surface Guides | FUNCKYCL.NG | 48da1a93ddcb5e51bbc2725b63402ce7 | Unclear | No copyright notice or licence in the guide; assuming copyright dLESKO ASSOCIATES |
-| Grok User Manual | GROK.NG | 8540703da350b44331628e5788cc7d99 | ARR |  |
+| Grok User Manual | GROK.NG | 8540703da350b44331628e5788cc7d99 | ARR | Copyright 1994-1995 by John F. Kaster and Interface Technologies, Inc. |
 | Grumpfish Library | GRUMP.NG | 99ca9c4157ba9053302aaffba56aaa35 | ARR | Copyright 1988-89 Greg Lief |
 | GrumpFish Speller Version 1.0 | SPELL.NG | 97816d031ec492c346d3fc7d550d4043 | ARR | Copyright 1993 Joseph D. Booth |
 | GT_LIB v1.0 Reference Guide Release 2.0 | GT_LIBNG.NG | c8a68d7461d454085cadf0f65a99411a | Public Domain | Public Domain library; so [published](https://norton-guides.davep.dev/gt_libng/index.html) |
@@ -77,10 +77,10 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Internal Guide for Clipper 5.X   » Guide | INTERNAL.NG | 0cf8c60e67284507e9bf544bd3e5ad24 | ARR | Copyright © Tom Groeger 1995; documentation expressly forbids transformation and publishing; email [sent to Tom](https://www.tomsoft.de/kontakt) on 2025-12-09 to request permission |
 | Interrupts & Ports | INT.NG | d11815e8d327d4369da20bf613d912e2 | Public Domain | Guide states it is in the public domain; so [published](https://norton-guides.davep.dev/int/index.html) |
 | Lamaura Dynamic Data Dictionary: Clipper | DYNADICT.NG | 9b81747e50ca6a8b406e95bf65433eb3 | ARR | Copyright 1991 Lamaura Development Limited |
-| Mach SIx v1.1c - Reference Guide | MACHSIX.NG | 4a8e6197e01ee6ec70a80427bde727c3 | ARR |  |
-| Mach SIx v1.5 - Reference Guide | M615.NG | 7d0fd658d737a52cd400eefce81f847e | ARR |  |
+| Mach SIx v1.1c - Reference Guide | MACHSIX.NG | 4a8e6197e01ee6ec70a80427bde727c3 | ARR | Copyright (c)1992,93 - SuccessWare 90, Inc |
+| Mach SIx v1.5 - Reference Guide | M615.NG | 7d0fd658d737a52cd400eefce81f847e | ARR | Copyright (c)1992,93 - SuccessWare 90, Inc |
 | Mach SIx v2.0 - Reference Guide | M62.NG | e0c34544a6dc0f7a6ec2300452960ff1 | ARR | Copyright © 1992-1994 SuccessWare 90, Inc |
-| Master Conversions Version 1.0 | MASTCON.NG | 07e796e221a676a2788417347644e327 | ARR |  |
+| Master Conversions Version 1.0 | MASTCON.NG | 07e796e221a676a2788417347644e327 | ARR | Copyright (c) 1988 by Redshift Computing; redistribution without charge permitted; so [published](https://norton-guides.davep.dev/mastcon/index.html) |
 | Microsoft C | MSC.NG | f5fbe4f6b8af4d569ce3a2bde5eac3f5 | ARR | Copyright (C) 1987, by Peter Norton Computing, Inc., was written by Deirdre Poeltler, Kevin Goldstein, Bruce F. Webster, John Socha, and Peter Norton. |
 | MOD File Format | MODFORM.NG | 03b2e2149150ebf7b5d3482303439629 | Unclear | Compiled by Greg Mahlknecht, but appears to be intended for distribution (and I do see to remember it kicking about lots of BBS systems; so [published](https://norton-guides.davep.dev/modform/index.html) |
 | More Clipper Part One | CLIPNCPP.NG | de8c5c7c310fd1776a0d16441854f594 | Unclear | Copyright 1996 Andi Jahja; no explicit licence to publish, but I remember this doing the rounds on BBS download lists and ftp sites, as a Clipper FAQ of sorts; so [published](https://norton-guides.davep.dev/clipncpp/index.html) |
@@ -119,7 +119,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | The Guide to Class(y) v2.0a | CLASS(Y).NG | d6a0f89d133349bea2c29d3f2bc2eb98 | ARR |  |
 | The Guide to Clip-4-Win version 3.0 | CLIP4WIN.NG | af9364b0790750fd533917bc8d4be9cb | ARR |  |
 | The Guide To Clipper | CLGUIDE.NG | dacc690195c8c65ec155205ed9199f47 | ARR |  |
-| The Guide to dGE 4.20 & GL 1.01 | DGE.NG | f3e1b987d6e689e7719c77f8df7b7ac9 | ARR |  |
+| The Guide to dGE 4.20 & GL 1.01 | DGE.NG | f3e1b987d6e689e7719c77f8df7b7ac9 | ARR | Copyright Bits Per Second Ltd 1990, 1991, 1992 |
 | The Library for Clipper | LIBGUIDE.NG | 0c8953705d9ab114b5a9ecf9a98b8f1b | ARR |  |
 | The Light Bulb Norton Guide | BULBS.NG | 8835930df132c2bfd355c368a44e1178 | ARR |  |
 | The OverLay() Library for Clipper | OVERCL.NG | caacec905b020363c676e427855eac35 | ARR |  |
