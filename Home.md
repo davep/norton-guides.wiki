@@ -18,6 +18,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | BandIT Reporter Version 2.0a             | BANDIT3.NG     | ARR     | Copyright 1992-1994 The Fieldston Consulting Group, Inc |
 | BIOS ref.                                | BIOS.NG        | Unclear | No copyright, no author, was common on BBS systems; contains information otherwise in the public domain; so [published](https://norton-guides.davep.dev/bios/index.html) |
 | Blinker 3.2 Online Reference             | BLINKER.NG     | ARR     | (C) 1990-95 Assembler Software Manufacturers Inc. |
+| Network programming with Clipper 5.2.    | BLNET.NG       | ARR     | No licence or copyright information in the guide; status unknown |
 | Btrieve User's Guide                     | BT.NG          | ARR     | No licence or copyright information in the guide; status unknown |
 | CA-Clipper 5.2 Internal Errors           | IERROR.NG      | ARR     | Copyright Computer Associates International |
 | CA-Clipper 5.2 » Drivers Guide           | C52G07B.NG     | ARR     | Copyright Computer Associates International |
