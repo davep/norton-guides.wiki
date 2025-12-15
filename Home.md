@@ -35,6 +35,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | CA-Clipper Tools » Book 4-Appendices     | TOOLS4-A.NG    | ARR     | Copyright Computer Associates International |
 | CA-Clipper Tools » Books 1-3             | TOOLS1-3.NG    | ARR     | Copyright Computer Associates International |
 | CA-Clipper User Group Directory          | CLIPUG.NG      | ARR     | Copyright Computer Associates International, but distribution is encouraged; so [published](https://norton-guides.davep.dev/clipug/index.html) |
+| Class(y)                                 | CLASS(Y)20d.NG | ARR     | Copyright © 1992-1994 Anton van Straaten (note guide was originally called CLASS(Y).NG but I already had an earlier version, so renamed this; see below |
 | Click! 2.00 Source Code Reformatter      | CLICK.NG       | ARR     | Copyright (C) 1997 Phil Barnett, All Rights Reserved Worldwide; but Click was also published as "Freeware" and I remember Phil promoting distribution; so [published](https://norton-guides.davep.dev/click/index.html) |
 | ClipMore 3.0 Reference Manual            | CM.NG          | ARR     | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
 | ClipMore Manual                          | CLIPMORE.NG    | ARR     | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
