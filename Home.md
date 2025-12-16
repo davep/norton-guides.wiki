@@ -41,7 +41,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | ClipMore Manual | CLIPMORE.NG | a188e22055e5a0e2b32b6d0d52ea1f7b | ARR | Copyright LodeStone Consortium 1992-94. All Rights Reserved |
 | Clipper 5.00a » Internal Errors  V1.01 | CL5IE101.NG | 3e3f3c3950457d5238d801179f57d7fa | ARR | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie101/index.html) |
 | Clipper 5.00a » Internal Errors  V1.04 | CL5IE4.NG | c8302ab016c5d8ddeac54abbc2a305cc | ARR | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5ie4/index.html) |
-| Clipper 5.00a » Internal Errors  V1.04 | CL5IE4.NG | 0e3bffca691fc0a207b97dee6cbf9dbe | ARR |  |
+| Clipper 5.00a » Internal Errors  V1.04 | CL5IE4.NG | 0e3bffca691fc0a207b97dee6cbf9dbe | ARR | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; also seems to be a duplicate of [this guide](https://norton-guides.davep.dev/cl5ie4/index.html) but with a different checksum |
 | Clipper 5.01 vs 1.29 Anomalies (#04) | CL5104.NG | 6cd20512c26e58a2f2337edb3d9c4929 | Unclear | No specific copyright notice, but was a NANFOR effort and was freely distributed via BBS systems back in the day; so [published](https://norton-guides.davep.dev/cl5104/index.html) |
 | Clipper 5.01a » Release Notes | C501A.NG | a85741e929ffad0d13e4bdd757669cd5 | ARR | Copyright Computer Associates 1992 |
 | Clipper 5.2c » Anomalies & IE's v0.99 | CL52AN00.NG | fa2b2f6a3ec17331b8beb9fdb1acf8cf | Free to publish | (C) Copyright 1993 Robert Hercz and says free to publish; so [published](https://norton-guides.davep.dev/cl52an00/index.html) |
@@ -72,7 +72,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Grumpfish Library | GRUMP.NG | 99ca9c4157ba9053302aaffba56aaa35 | ARR | Copyright 1988-89 Greg Lief |
 | GrumpFish Speller Version 1.0 | SPELL.NG | 97816d031ec492c346d3fc7d550d4043 | ARR | Copyright 1993 Joseph D. Booth |
 | GT_LIB v1.0 Reference Guide Release 2.0 | GT_LIBNG.NG | c8a68d7461d454085cadf0f65a99411a | Public Domain | Public Domain library; so [published](https://norton-guides.davep.dev/gt_libng/index.html) |
-| H_LIB52 v1.0 Reference Guide Release 1.0 | H_LIBNG.NG | 270c58e7efa85375f117c1f7f3631080 | ARR |  |
+| H_LIB52 v1.0 Reference Guide Release 1.0 | H_LIBNG.NG | 270c58e7efa85375f117c1f7f3631080 | Public Domain | The guide is in the public domain, and I've also verified with Martin that it's okay to publish; so [published](https://norton-guides.davep.dev/h_libng/index.html) |
 | iAPx86 | X86.NG | 0167777527695ba472aaa6f8c367bb2b | Unclear | No copyright notice, no author given; but I seem to remember it and other forms of it doing the rounds on BBS systems; so [published](https://norton-guides.davep.dev/x86/index.html) |
 | Internal Guide for Clipper 5.X   » Guide | INTERNAL.NG | 0cf8c60e67284507e9bf544bd3e5ad24 | ARR | Copyright © Tom Groeger 1995; documentation expressly forbids transformation and publishing; email [sent to Tom](https://www.tomsoft.de/kontakt) on 2025-12-09 to request permission |
 | Interrupts & Ports | INT.NG | d11815e8d327d4369da20bf613d912e2 | Public Domain | Guide states it is in the public domain; so [published](https://norton-guides.davep.dev/int/index.html) |
@@ -85,7 +85,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | MOD File Format | MODFORM.NG | 03b2e2149150ebf7b5d3482303439629 | Unclear | Compiled by Greg Mahlknecht, but appears to be intended for distribution (and I do see to remember it kicking about lots of BBS systems; so [published](https://norton-guides.davep.dev/modform/index.html) |
 | More Clipper Part One | CLIPNCPP.NG | de8c5c7c310fd1776a0d16441854f594 | Unclear | Copyright 1996 Andi Jahja; no explicit licence to publish, but I remember this doing the rounds on BBS download lists and ftp sites, as a Clipper FAQ of sorts; so [published](https://norton-guides.davep.dev/clipncpp/index.html) |
 | MrDebug for CA-Clipper Ver 1.20.147ß | MRDEBUG.NG | d8774416568abcf301eae4541f096187 | ARR | Copyright Dark Black Software Ltd, 1993-95. Permission to publish given by Darren Lancaster; so [published](https://norton-guides.davep.dev/mrdebug/index.html) |
-| Nanforum Toolkit v2.1 Reference Guide | NANFOR1.NG | fe2575156e130c616a0ed964b7e97c20 | ARR |  |
+| Nanforum Toolkit v2.1 Reference Guide | NANFOR1.NG | fe2575156e130c616a0ed964b7e97c20 | Public Domain | Public domain library, so [published](https://norton-guides.davep.dev/nanfor1/index.html) |
 | Nanforum Toolkit v3.05 Reference Guide | NANFOR.NG | 50391a344a7a99cb58f0a445256195d9 | Public Domain | Public domain library, so [published](https://norton-guides.davep.dev/nanfor/index.html) |
 | NANTUCKET TOOLS II for Clipper 5.01 | NT2501US.NG | fab72b29e82b6c48846288396c737fe1 | ARR | Copyright Nantucket Corp. 1991 |
 | NEC P6 Steuerzeichen | NEC_P6.NG | 874ce7fe6febd325f9f7bec620a022ac | Unclear | No copyright/licence included; author was Peter Prenting |
