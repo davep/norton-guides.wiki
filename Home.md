@@ -98,11 +98,11 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | PERL 4.0 Reference Guide | PERL.NG | 20426a4caec6011e9959163e3688519b | ARR |  |
 | PKZIP 2.0 Reference Guide | PKZIP2.NG | 251159ad5c7b32c1f14fc8d8d657d4fe | ARR |  |
 | Programmers Reference 0.02b | PROGREF.NG | 892f399f7c90e007d3eb804b01d3d92f | ARR |  |
-| PS Error NG File | PSERROR.NG | e769a4896bbaf5212e19b5c57dbbd1d5 | ARR |  |
+| PS Error NG File | PSERROR.NG | e769a4896bbaf5212e19b5c57dbbd1d5 | ARR | Copyright 1993 Extrasensory Software |
 | QuickBASIC 3.0 | QBASIC.NG | 6fbdab0631af51005174be777fb7e0a7 | ARR |  |
 | R&R Tips & Techniques | RR-TIPS.NG | 9d434cdffeabaa75ef18a80472b33e73 | ARR |  |
 | Ralf Brown | RBINT.NG | 55dc6f0c8a96ed8130abe35e26c86e57 | ARR |  |
-| rBug Report Debugger (v1.0a) | RBUG.NG | 4e5362955d6b85b5c6823a139724c7d3 | ARR |  |
+| rBug Report Debugger (v1.0a) | RBUG.NG | 4e5362955d6b85b5c6823a139724c7d3 | ARR | (C) Copyright 1992-94 Fieldston Consulting Group, Inc. |
 | Rescue5 v1.0 CA-Clipper 5 decompiler  ► | RESCUE.NG | cf37c4ea0513fea68e10112c44bfa3c0 | ARR |  |
 | SIx Driver RDD - Reference Guide (1.0) | DBFSIX.NG | efd48e30aef552cc9df1b2e00bb7af18 | ARR |  |
 | SIx Driver RDD v3.00 - Reference Guide | SIX3.NG | 3ba02880ab024c9fae19d7b3359344eb | ARR |  |
@@ -111,7 +111,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Syntaxes PostScript | POSTSCRI.NG | 09c2d17da8d3621fd446dc1af6472f69 | ARR |  |
 | TASM v4.0 | TASM4.NG | ddbf796119fd38fa3bb102331cc75192 | ARR |  |
 | Tasq Common files | TASQ_COM.NG | 9235c5faac3c102c1483f7a62eae1cf7 | ARR |  |
-| TechWriter 2.0 User Guide | TW.NG | 323d54fb54ed9e35091b320f11629007 | ARR |  |
+| TechWriter 2.0 User Guide | TW.NG | 323d54fb54ed9e35091b320f11629007 | ARR | Copyright 1991, 1992 and 1993 by John F. Kaster and Interface Technologies, Inc |
 | Telepathy Communications Library | TELEPATH.NG | 94d878000c57ac5a6fd25dffcde759f9 | ARR |  |
 | TexAS Laser Printer Library | TEXLASER.NG | ce618c30b6e9deded56a936005c3da60 | ARR |  |
 | The Beatles | BEATLES.NG | b3e353b0d0f7ff86eeb37d2f1dbe71ba | ARR |  |
