@@ -95,19 +95,19 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | OSLIB v1.06 | OSLIB.NG | 95af0c03b14a4a00b941badc5df717b6 | Public Domain | My library, my guide, public domain; so [published](https://norton-guides.davep.dev/oslib/index.html) |
 | Paradox Engine 2.0 for C | PXENG.NG | 378c54d2ad324f5c3b22b2ec5d71e069 | ARR | Copyright (C) 1991 by Larry McElderry, portions Copyright (C) 1991 by Borland International Inc. |
 | PBMake 2.15 for Clipper, Xbase++, C and  | PBMAKE.NG | 1e498a4bb0509a02398a19e7a7afecba | Freeware | Copyright (C) 1998 Phil Barnett; "PBMake is freeware"; so [published](https://norton-guides.davep.dev/pbmake/index.html) |
-| PERL 4.0 Reference Guide | PERL.NG | 20426a4caec6011e9959163e3688519b | ARR |  |
-| PKZIP 2.0 Reference Guide | PKZIP2.NG | 251159ad5c7b32c1f14fc8d8d657d4fe | ARR |  |
-| Programmers Reference 0.02b | PROGREF.NG | 892f399f7c90e007d3eb804b01d3d92f | ARR |  |
+| PERL 4.0 Reference Guide | PERL.NG | 20426a4caec6011e9959163e3688519b | Artistic License | This is a NG-based version of the perl 4 manual, which I believe is under the Artistic Licence; so [published](https://norton-guides.davep.dev/perl/index.html) |
+| PKZIP 2.0 Reference Guide | PKZIP2.NG | 251159ad5c7b32c1f14fc8d8d657d4fe | ARR | [Published](https://norton-guides.davep.dev/pkzip2/index.html) in the spirit of PKZIP's original shareware approach. |
+| Programmers Reference 0.02b | PROGREF.NG | 892f399f7c90e007d3eb804b01d3d92f | Unclear | The licence isn't clear but it seems intended for general consumption; so [published](https://norton-guides.davep.dev/progref/index.html) |
 | PS Error NG File | PSERROR.NG | e769a4896bbaf5212e19b5c57dbbd1d5 | ARR | Copyright 1993 Extrasensory Software |
-| QuickBASIC 3.0 | QBASIC.NG | 6fbdab0631af51005174be777fb7e0a7 | ARR |  |
-| R&R Tips & Techniques | RR-TIPS.NG | 9d434cdffeabaa75ef18a80472b33e73 | ARR |  |
-| Ralf Brown | RBINT.NG | 55dc6f0c8a96ed8130abe35e26c86e57 | ARR |  |
+| QuickBASIC 3.0 | QBASIC.NG | 6fbdab0631af51005174be777fb7e0a7 | ARR | Copyright (C) 1987 by Peter Norton Computing, Inc. |
+| R&R Tips & Techniques | RR-TIPS.NG | 9d434cdffeabaa75ef18a80472b33e73 | Unclear | Credits say "Use it as you like, distribute is freely"; so [published](https://norton-guides.davep.dev/rr-tips/index.html) |
+| Ralf Brown | RBINT.NG | 55dc6f0c8a96ed8130abe35e26c86e57 | Unclear | Copyright (c) 1989,1990,1991,1992,1993,1994,1995,1996,1997 Ralf Brown but was also heavily distributed on BBSs and on the net, with encouragement; so [published](https://norton-guides.davep.dev/rbint/index.html)  |
 | rBug Report Debugger (v1.0a) | RBUG.NG | 4e5362955d6b85b5c6823a139724c7d3 | ARR | (C) Copyright 1992-94 Fieldston Consulting Group, Inc. |
-| Rescue5 v1.0 CA-Clipper 5 decompiler  ► | RESCUE.NG | cf37c4ea0513fea68e10112c44bfa3c0 | ARR |  |
-| SIx Driver RDD - Reference Guide (1.0) | DBFSIX.NG | efd48e30aef552cc9df1b2e00bb7af18 | ARR |  |
-| SIx Driver RDD v3.00 - Reference Guide | SIX3.NG | 3ba02880ab024c9fae19d7b3359344eb | ARR |  |
-| SOS Help! v2.03 for CA-Clipper | SOS4CLIP.NG | f90b84f6561f68c4cc4a17fe3e259ccf | ARR |  |
-| sxApi Library Online Reference | SIX.NG | dd4573b9902af9b6326c7081e2729dc7 | ARR |  |
+| Rescue5 v1.0 CA-Clipper 5 decompiler  ► | RESCUE.NG | cf37c4ea0513fea68e10112c44bfa3c0 | ARR | (c) APTware 1993 - 1994 |
+| SIx Driver RDD - Reference Guide (1.0) | DBFSIX.NG | efd48e30aef552cc9df1b2e00bb7af18 | ARR | (c) Copyright SuccessWare 90, Inc. 1992 |
+| SIx Driver RDD v3.00 - Reference Guide | SIX3.NG | 3ba02880ab024c9fae19d7b3359344eb | ARR | Copyright (c)1992-1995 SuccessWare 90, Inc. |
+| SOS Help! v2.03 for CA-Clipper | SOS4CLIP.NG | f90b84f6561f68c4cc4a17fe3e259ccf | ARR | Copyright (c) 1988-1993 Lamaura Development Limited |
+| sxApi Library Online Reference | SIX.NG | dd4573b9902af9b6326c7081e2729dc7 | Unclear | This seems to be documentation for a proprietary library, but aimed at Harbour |
 | Syntaxes PostScript | POSTSCRI.NG | 09c2d17da8d3621fd446dc1af6472f69 | ARR |  |
 | TASM v4.0 | TASM4.NG | ddbf796119fd38fa3bb102331cc75192 | ARR |  |
 | Tasq Common files | TASQ_COM.NG | 9235c5faac3c102c1483f7a62eae1cf7 | ARR |  |
