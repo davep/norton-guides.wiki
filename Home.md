@@ -89,12 +89,12 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Nanforum Toolkit v3.05 Reference Guide | NANFOR.NG | 50391a344a7a99cb58f0a445256195d9 | Public Domain | Public domain library, so [published](https://norton-guides.davep.dev/nanfor/index.html) |
 | NANTUCKET TOOLS II for Clipper 5.01 | NT2501US.NG | fab72b29e82b6c48846288396c737fe1 | ARR | Copyright Nantucket Corp. 1991 |
 | NEC P6 Steuerzeichen | NEC_P6.NG | 874ce7fe6febd325f9f7bec620a022ac | Unclear | No copyright/licence included; author was Peter Prenting |
-| NetLib, Version 6.5 | NLC65.NG | 13b30211b46baddcaaafe023480fd3db | ARR |  |
+| NetLib, Version 6.5 | NLC65.NG | 13b30211b46baddcaaafe023480fd3db | ARR | Copyright (C) 1996 Communication Horizons |
 | Network programming with Clipper 5.2 | BLNET.NG | 102c49632f9a7c2ca6b6432078930601 | Unclear | No licence or copyright information in the guide; status unknown |
-| NOVLIB 2.1 » Library of Novell functions | NOVLIB.NG | 380b5aabbbad2d84322c879adaa67e61 | ARR |  |
-| OSLIB v1.06 | OSLIB.NG | 95af0c03b14a4a00b941badc5df717b6 | ARR |  |
-| Paradox Engine 2.0 for C | PXENG.NG | 378c54d2ad324f5c3b22b2ec5d71e069 | ARR |  |
-| PBMake 2.15 for Clipper, Xbase++, C and  | PBMAKE.NG | 1e498a4bb0509a02398a19e7a7afecba | ARR |  |
+| NOVLIB 2.1 » Library of Novell functions | NOVLIB.NG | 380b5aabbbad2d84322c879adaa67e61 | ARR | Copyright (C) 1993 ASM Inc. |
+| OSLIB v1.06 | OSLIB.NG | 95af0c03b14a4a00b941badc5df717b6 | Public Domain | My library, my guide, public domain; so [published](https://norton-guides.davep.dev/oslib/index.html) |
+| Paradox Engine 2.0 for C | PXENG.NG | 378c54d2ad324f5c3b22b2ec5d71e069 | ARR | Copyright (C) 1991 by Larry McElderry, portions Copyright (C) 1991 by Borland International Inc. |
+| PBMake 2.15 for Clipper, Xbase++, C and  | PBMAKE.NG | 1e498a4bb0509a02398a19e7a7afecba | Freeware | Copyright (C) 1998 Phil Barnett; "PBMake is freeware"; so [published](https://norton-guides.davep.dev/pbmake/index.html) |
 | PERL 4.0 Reference Guide | PERL.NG | 20426a4caec6011e9959163e3688519b | ARR |  |
 | PKZIP 2.0 Reference Guide | PKZIP2.NG | 251159ad5c7b32c1f14fc8d8d657d4fe | ARR |  |
 | Programmers Reference 0.02b | PROGREF.NG | 892f399f7c90e007d3eb804b01d3d92f | ARR |  |
