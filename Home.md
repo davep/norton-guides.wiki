@@ -108,9 +108,8 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | SIx Driver RDD v3.00 - Reference Guide | SIX3.NG | 3ba02880ab024c9fae19d7b3359344eb | ARR | Copyright (c)1992-1995 SuccessWare 90, Inc. |
 | SOS Help! v2.03 for CA-Clipper | SOS4CLIP.NG | f90b84f6561f68c4cc4a17fe3e259ccf | ARR | Copyright (c) 1988-1993 Lamaura Development Limited |
 | sxApi Library Online Reference | SIX.NG | dd4573b9902af9b6326c7081e2729dc7 | Unclear | This seems to be documentation for a proprietary library, but aimed at Harbour |
-| Syntaxes PostScript | POSTSCRI.NG | 09c2d17da8d3621fd446dc1af6472f69 | ARR |  |
-| TASM v4.0 | TASM4.NG | ddbf796119fd38fa3bb102331cc75192 | ARR |  |
-| Tasq Common files | TASQ_COM.NG | 9235c5faac3c102c1483f7a62eae1cf7 | ARR |  |
+| Syntaxes PostScript | POSTSCRI.NG | 09c2d17da8d3621fd446dc1af6472f69 | Unclear | No author or copyright information included, but seems to be made up of publicly-available information; so [published](https://norton-guides.davep.dev/postscri/index.html) |
+| TASM v4.0 | TASM4.NG | ddbf796119fd38fa3bb102331cc75192 | Unclear | Nothing to suggest it can't be published, and seems to contain publicly-available information; so [published](https://norton-guides.davep.dev/tasm4/index.html) |
 | TechWriter 2.0 User Guide | TW.NG | 323d54fb54ed9e35091b320f11629007 | ARR | Copyright 1991, 1992 and 1993 by John F. Kaster and Interface Technologies, Inc |
 | Telepathy Communications Library | TELEPATH.NG | 94d878000c57ac5a6fd25dffcde759f9 | ARR |  |
 | TexAS Laser Printer Library | TEXLASER.NG | ce618c30b6e9deded56a936005c3da60 | ARR |  |
