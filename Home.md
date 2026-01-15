@@ -111,8 +111,8 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | Syntaxes PostScript | POSTSCRI.NG | 09c2d17da8d3621fd446dc1af6472f69 | Unclear | No author or copyright information included, but seems to be made up of publicly-available information; so [published](https://norton-guides.davep.dev/postscri/index.html) |
 | TASM v4.0 | TASM4.NG | ddbf796119fd38fa3bb102331cc75192 | Unclear | Nothing to suggest it can't be published, and seems to contain publicly-available information; so [published](https://norton-guides.davep.dev/tasm4/index.html) |
 | TechWriter 2.0 User Guide | TW.NG | 323d54fb54ed9e35091b320f11629007 | ARR | Copyright 1991, 1992 and 1993 by John F. Kaster and Interface Technologies, Inc |
-| Telepathy Communications Library | TELEPATH.NG | 94d878000c57ac5a6fd25dffcde759f9 | ARR |  |
-| TexAS Laser Printer Library | TEXLASER.NG | ce618c30b6e9deded56a936005c3da60 | ARR |  |
+| Telepathy Communications Library | TELEPATH.NG | 94d878000c57ac5a6fd25dffcde759f9 | ARR | Copyright 1990-1993 by Extrasensory Software All rights reserved |
+| TexAS Laser Printer Library | TEXLASER.NG | ce618c30b6e9deded56a936005c3da60 | ARR | Copyright (c) 1991 Texas Associated Software All Rights Reserved |
 | The Beatles | BEATLES.NG | b3e353b0d0f7ff86eeb37d2f1dbe71ba | ARR |  |
 | The Expert Help Hypertext System | EH-INFO.NG | 01fdeef77284935085a7571d7b818118 | ARR |  |
 | The Guide to Class(y) v2.0a | CLASS(Y).NG | d6a0f89d133349bea2c29d3f2bc2eb98 | ARR |  |
@@ -122,7 +122,7 @@ Also, if you have access to the copyright holder of any of these guides and if y
 | The Library for Clipper | LIBGUIDE.NG | 0c8953705d9ab114b5a9ecf9a98b8f1b | ARR |  |
 | The Light Bulb Norton Guide | BULBS.NG | 8835930df132c2bfd355c368a44e1178 | ARR |  |
 | The OverLay() Library for Clipper | OVERCL.NG | caacec905b020363c676e427855eac35 | ARR |  |
-| Tom Rettigs Library | TR.NG | cd72a3bc5f879e58564de28d8be400db | ARR |  |
+| Tom Rettigs Library | TR.NG | cd72a3bc5f879e58564de28d8be400db | Public Domain | Placed in the Public Domain by Tom Rettig Assoc. |
 | Trident SVGA Database. | TRIDENT.NG | 2715855d01650400b75c88526a6232e7 | ARR |  |
 | Turbo Basic | TBASIC.NG | 3da51e4518cd4f0f8bc42de32d7b51a2 | ARR |  |
 | Turbo C | TCC.NG | d6eee0cb92ac971df4ee25c6cee4e1f1 | ARR |  |
